@@ -1,0 +1,5 @@
+product_category,price_change_pct,new_avg_price,qty_change_pct,revenue_point,revenue_change_pct,revenue_change_pct_ci_low,revenue_change_pct_ci_high
+garden_tools,-0.1,99.21,0.0112,428203.43,-0.0899,-0.0925,-0.0871
+garden_tools,-0.05,104.73,0.0055,449408.4,-0.0448,-0.0461,-0.0434
+garden_tools,0.05,115.75,-0.0052,491470.6,0.0446,0.0431,0.046
+garden_tools,0.1,121.26,-0.0101,512340.23,0.0889,0.0859,0.0917

@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI lock files (created while a .pbix is open)
+~$*.pbix
+
+# Raw source data — large, public Kaggle download.
+# See README.md "How to Run the Notebook" for how to obtain it.
+data/raw/
+
+# Logs
+*.log

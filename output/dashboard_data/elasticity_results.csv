@@ -1,0 +1,5 @@
+product_category,n_obs,elasticity,ci_low,ci_high,p_value,significant,r_squared
+electronics,1313,-0.0898,-0.1191,-0.0606,0.0,True,0.0685
+telephony,2325,0.0257,-0.0034,0.0549,0.0833,False,0.0153
+garden_tools,1340,-0.106,-0.1341,-0.078,0.0,True,0.0377
+housewares,4022,-0.0216,-0.04,-0.0033,0.021,True,0.0089

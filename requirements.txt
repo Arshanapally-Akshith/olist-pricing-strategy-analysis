@@ -1,0 +1,11 @@
+# Core analysis (imported directly in notebook/olist_pricing_analysis.ipynb and scripts/export_dashboard_data.py)
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+statsmodels>=0.14.0
+scipy>=1.10.0
+patsy>=0.5.3
+
+# Notebook execution environment (required to open and run the .ipynb)
+jupyter>=1.0.0
+ipykernel>=6.20.0
