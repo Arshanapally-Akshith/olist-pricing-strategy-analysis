@@ -64,6 +64,8 @@ download the dataset from Kaggle and place the CSVs in `data/raw/` before runnin
   | Telephony | +0.026 | No — inconclusive |
 
 - **Demand is inelastic** where a reliable signal exists — quantity barely responds to price, so discounting tends to lose revenue rather than gain it.
+- Four product categories with sufficient historical price variation were modeled (Garden Tools, Electronics, Housewares, and Telephony). Garden Tools was selected for the pricing simulation because it showed the largest statistically significant elasticity estimate among the analyzed categories. Electronics also exhibited a meaningful signal, while Housewares had only a negligible economic effect and Telephony's estimate was not statistically significant.
+  
 - **Recommendation:** pilot a **+5% price increase on Garden Tools**, the category with the clearest, largest reliable elasticity signal. Bootstrapped projection: **+4.5% revenue** (95% CI: +4.3% to +4.6%).
 
 Full reasoning, diagnostics, and caveats are in the notebook and in `report/executive_summary.md`.
